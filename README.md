@@ -1,4 +1,10 @@
-# КП6 (Варіант 13): Система освітлення з IoT — Просунутий рівень
+<div align="center">
+  
+# КП6 (Варіант 13): Система освітлення з IoT
+
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://vshymanskyy.github.io/StandWithUkraine/)
+
+</div>
 
 Навчальний Android-застосунок `ua.kpi.iot_lighting.prac6` (minSdk 30, targetSdk 37), який продовжує КП5. Практичні заняття 21–27: анімації, CSV і JSON, фото й документи, PDF-звіти, тести й покриття, моніторинг ресурсів, релізна збірка.
 
